@@ -49,7 +49,7 @@
         <select name="sclass" required>
             <option value="">Select Class</option>
             <?php
-            // Fetch classes from studentclass table
+    
             $conn = mysqli_connect("localhost", "root", "", "crud") or die("Connection failed");
             $class_sql = "SELECT * FROM studentclass";
             $class_result = mysqli_query($conn, $class_sql) or die("Query Failed");
